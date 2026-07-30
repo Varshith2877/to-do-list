@@ -1,0 +1,46 @@
+[
+  {
+    "id": "49fa95eb-eee7-4924-af32-f21ad3494360",
+    "title": "Complete To-Do List Application MVP",
+    "description": "Verify all endpoints, search, filter, and responsive UI features.",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-07-30",
+    "createdAt": "2026-07-28T06:03:40.465Z",
+    "updatedAt": "2026-07-30T06:03:40.465Z",
+    "completedAt": null
+  },
+  {
+    "id": "ebc9a87d-47da-46f0-99a9-1fd95f6996ad",
+    "title": "Review Sprint Project Requirements",
+    "description": "Ensure functional requirements, user stories, and acceptance criteria are satisfied.",
+    "priority": "High",
+    "status": "Completed",
+    "dueDate": "2026-07-30",
+    "createdAt": "2026-07-27T06:03:40.465Z",
+    "updatedAt": "2026-07-30T06:03:40.465Z",
+    "completedAt": "2026-07-30T04:03:40.465Z"
+  },
+  {
+    "id": "2672c440-e11f-48cd-ba17-7b63fd6c1d41",
+    "title": "Design Responsive Dashboard Wireframes",
+    "description": "Create glassmorphic task card layouts and priority status indicators.",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-08-01",
+    "createdAt": "2026-07-29T06:03:40.465Z",
+    "updatedAt": "2026-07-29T06:03:40.465Z",
+    "completedAt": null
+  },
+  {
+    "id": "fb4ee925-511d-4c86-bfd9-99b25fc630f4",
+    "title": "Buy Groceries for the Week",
+    "description": "Milk, organic eggs, sourdough bread, avocado, fresh fruits, and spinach.",
+    "priority": "Low",
+    "status": "Pending",
+    "dueDate": "2026-08-03",
+    "createdAt": "2026-07-29T18:03:40.465Z",
+    "updatedAt": "2026-07-29T18:03:40.465Z",
+    "completedAt": null
+  }
+]
